@@ -21,3 +21,9 @@ A table of each gene's control mean, treated mean and log2 fold change, also sav
 
 ## Licence
 MIT. See the `LICENSE` file.
+## Files
+- `data/`: the made-up counts and sample groups
+- `python/summary.py`: the analysis script in Python
+- `r/summary.R`: the same analysis in R
+- `MY_ANALYSIS.md`: my findings
+- `requirements.txt`: the Python library needed. 
