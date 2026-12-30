@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Gene expression summary"
+authors:
+  - family-names: "Iktidar"
+    given-names: "Azmain"
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://github.com/AzmainIktidar27/gene-expression-summary"
+license: MIT 
